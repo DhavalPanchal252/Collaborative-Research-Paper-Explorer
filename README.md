@@ -1,18 +1,10 @@
 <p align="center">
-  <h1 align="center">🧠 ArxivMind</h1>
+  <h1 align="center">ArxivMind</h1>
   <p align="center">
     <strong>AI-Powered Research Paper Analysis Platform</strong>
   </p>
   <p align="center">
     Upload academic PDFs • Chat with your paper using RAG • Explore extracted figures with AI explanations
-  </p>
-  <p align="center">
-    <a href="#features">Features</a> •
-    <a href="#tech-stack">Tech Stack</a> •
-    <a href="#architecture">Architecture</a> •
-    <a href="#getting-started">Getting Started</a> •
-    <a href="#api-reference">API Reference</a> •
-    <a href="#testing">Testing</a>
   </p>
 </p>
 
