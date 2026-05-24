@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/logo.jpeg" alt="ArxivMind Logo" width="200">
+  <!-- <img src="images/logo.jpeg" alt="ArxivMind Logo" width="200"> -->
   <h1 align="center">ArxivMind</h1>
   <p align="center">
     <strong>AI-Powered Research Paper Analysis Platform</strong>
