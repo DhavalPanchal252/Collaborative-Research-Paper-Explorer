@@ -1,4 +1,5 @@
 <p align="center">
+  <img src="images/logo.jpeg" alt="ArxivMind Logo" width="200">
   <h1 align="center">ArxivMind</h1>
   <p align="center">
     <strong>AI-Powered Research Paper Analysis Platform</strong>
@@ -10,7 +11,17 @@
 
 ---
 
-## 📌 About
+## � Demo
+
+Watch ArxivMind in action:
+
+[![ArxivMind Demo](https://img.youtube.com/vi/1rjdQ2PEF0I/maxresdefault.jpg)](https://youtu.be/1rjdQ2PEF0I?si=RhPIrAfVX8Wq6SGk)
+
+**[🎬 Watch Full Demo on YouTube](https://youtu.be/1rjdQ2PEF0I?si=RhPIrAfVX8Wq6SGk)**
+
+---
+
+## �📌 About
 
 **ArxivMind** is a full-stack, AI-powered platform that transforms the way researchers interact with academic papers. Upload any research PDF — the system automatically extracts text, builds a semantic search index, discovers figures, and lets you have a natural-language conversation grounded in the paper's content using **Retrieval-Augmented Generation (RAG)**.
 
